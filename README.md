@@ -449,7 +449,11 @@ I'm continuously improving my skills in:
 
 ---
 
+# 📈 GitHub Contribution Graph
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arafatpjl&theme=tokyo-night" />
+</p>
 
 # 🤝 Connect With Me
 
