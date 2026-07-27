@@ -449,13 +449,14 @@ I'm continuously improving my skills in:
 
 ---
 
-# 🐍 Contribution Snake
+# 📈 GitHub Contribution History
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+  <img 
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arafatpjl&theme=tokyonight"
+    alt="GitHub Contribution History"
+  />
 </p>
-
----
 
 # 🤝 Connect With Me
 
