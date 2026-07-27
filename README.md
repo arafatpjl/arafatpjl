@@ -449,14 +449,7 @@ I'm continuously improving my skills in:
 
 ---
 
-# 📈 GitHub Contribution History
 
-<p align="center">
-  <img 
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arafatpjl&theme=tokyonight"
-    alt="GitHub Contribution History"
-  />
-</p>
 
 # 🤝 Connect With Me
 
