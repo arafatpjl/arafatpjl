@@ -423,37 +423,6 @@ I'm continuously improving my skills in:
 
 ---
 
-# 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arafatpjl&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" alt="Arafat's GitHub Stats"/>
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arafatpjl&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=arafatpjl&theme=tokyonight" alt="GitHub Streak"/>
-</p>
-
----
-
-# 📈 GitHub Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arafatpjl&theme=tokyo-night" alt="GitHub Contribution Graph"/>
-</p>
-
----
-
-# 📈 GitHub Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arafatpjl&theme=tokyo-night" />
-</p>
 
 # 🤝 Connect With Me
 
