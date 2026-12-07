@@ -1,6 +1,6 @@
 # Arafat Hossan
 
-<h1 align="center">Arafat Hossan</h1> <h3 align="center">Senior Software Engineer · Backend & Data Engineering</h3> <p align="center"> Melbourne, Australia &nbsp;·&nbsp; 7+ years building enterprise systems, APIs and data platforms </p> <p align="center"> <a href="https://www.linkedin.com/in/arafat-hossan-software-data-dba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:arafathossan9101@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> </p>
+<p align="left"> <a href="https://www.linkedin.com/in/arafat-hossan-software-data-dba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:arafathossan9101@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> </p>
 
 ### Senior Software Engineer | Backend & Data Engineering
 
