@@ -422,20 +422,7 @@ I'm continuously improving my skills in:
 
 ### 🎓 Master of Science in Data Analytics
 
----
 
-
-# 🤝 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/arafat-hossan-software-data-dba">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:arafathossan9101@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
 
 ---
 
