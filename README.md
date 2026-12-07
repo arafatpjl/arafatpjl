@@ -1,40 +1,159 @@
-<h1 align="center">Arafat Hossan</h1> <h3 align="center">Senior Software Engineer · Backend & Data Engineering</h3> <p align="center"> Melbourne, Australia &nbsp;·&nbsp; 7+ years building enterprise systems, APIs and data platforms </p> <p align="center"> <a href="https://www.linkedin.com/in/arafat-hossan-software-data-dba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:arafathossan9101@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> </p>
-About
+# Arafat Hossan
 
-I'm a Senior Software Engineer with 7+ years of professional experience designing and delivering enterprise applications, REST APIs and data platforms. My work spans the full path from backend services to the data warehouses and reports a business runs on, built mainly on .NET and SQL Server and deployed on Azure and AWS.
+### Senior Software Engineer | Backend & Data Engineering
 
-I've built systems across ERP, manufacturing, finance, HR, healthcare and e-commerce, with a focus on clean architecture, performance and maintainability. I also mentor junior developers and contribute to technical decisions in cross-functional Agile teams.
+Senior Software Engineer with **7+ years of professional software development experience**, specializing in enterprise application development, backend engineering, scalable REST APIs, database solutions, and data engineering.
 
-Education: Master of Research in IT (Data Analytics) · MSc in Data Analytics
-Certifications: Oracle Certified Associate (OCA) · Oracle Database SQL Expert
-Open to: roles across Australia
+Experienced in building business-critical software solutions using **C#, .NET, ASP.NET Core, SQL Server, Oracle, Python, and modern data technologies**. Passionate about clean architecture, scalable systems, performance optimization, and solving complex business challenges through technology.
 
-What I Do
-Backend engineering: scalable ASP.NET Core Web APIs and distributed services built on Clean Architecture, SOLID and proven design patterns
-Enterprise systems: ERP and business management platforms covering production, inventory, HR, finance and reporting
-Data engineering: ETL/ELT pipelines, dimensional data warehouses (star and snowflake schemas), batch and stream processing with Spark and Kafka
-Business intelligence: Power BI, SSRS, SSAS and Tableau reporting for business stakeholders
-Cloud & DevOps: Azure and AWS deployments, CI/CD pipelines and containerised delivery with Docker
-Tech Stack
-<p> <img src="https://skillicons.dev/icons?i=cs,dotnet,python,js,ts,react,angular,postgres,mysql,mongodb,azure,aws,docker,git,github,linux&perline=8" alt="Tech stack"/> </p>
-Area	Technologies
-Languages	C#, Python, JavaScript, TypeScript, SQL, PowerShell, Shell
-Backend	.NET, ASP.NET Core, ASP.NET MVC, Web API, Entity Framework, LINQ
-Frontend	React, Angular, AngularJS, HTML5, CSS3, Bootstrap
-Databases	SQL Server, Oracle, PostgreSQL, MySQL, MongoDB, SQLite
-Data Engineering	Apache Spark (PySpark), Apache Kafka, SSIS, Snowflake, Azure Data Factory, Azure Databricks
-BI & Reporting	Power BI, SSRS, SSAS, Tableau, Crystal Reports, Oracle BI Publisher, OTBI
-Cloud & DevOps	Azure, AWS (EC2, S3, RDS, Lambda), Azure DevOps, GitHub Actions, CI/CD, Docker
-Architecture	Clean Architecture, SOLID, DDD concepts, Microservices, Event-Driven Architecture, REST API design
-Featured Work
-Project	Overview	Stack
-Manufacturing ERP Platform	Enterprise platform for production, inventory, HR, finance and reporting	C#, .NET, ASP.NET, SQL Server, Oracle, REST APIs
-Enterprise Data Warehouse	Dimensional warehouse with fact/dimension tables and historical data for BI and reporting	SQL Server, SSIS, ETL/ELT, Power BI
-Sales Analytics Platform	Revenue, product, customer segmentation and profitability analysis with dashboards	Python, Pandas, SQL Server, PostgreSQL, Power BI, Docker
-Hotel Booking System	Reservation platform with search, booking, customer management, authentication and payments	ASP.NET Core, C#, Entity Framework, SQL Server, React / Angular
-Currently Exploring
+📍 Melbourne, Australia | 🌏 Open to opportunities across Australia and internationally
 
-LLM applications and RAG · AI agents with LangChain · Apache Airflow · Microsoft Fabric · Kubernetes
+---
 
-GitHub Stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=arafatpjl&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arafatpjl&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Top languages"/> </p>
+## About Me
+
+- 7+ years of professional software development experience.
+- Enterprise application development and backend engineering.
+- Strong expertise in C#, .NET, ASP.NET Core, and RESTful APIs.
+- Extensive experience with relational and NoSQL databases.
+- Experience in data engineering, ETL pipelines, and business intelligence.
+- Exposure to AWS, Microsoft Azure, and CI/CD practices.
+- Experience across manufacturing, ERP, healthcare, and enterprise systems.
+- MSc in Data Analytics.
+- Master of Research in Information Technology (Data Analytics).
+
+---
+
+## Technical Skills
+
+**Languages**
+
+
+
+
+\
+
+
+**Backend Development**
+
+
+
+\
+
+
+ASP.NET MVC · LINQ · Dependency Injection · SOLID · Clean Architecture · Design Patterns · API Integration
+
+**Frontend Development**
+
+
+
+\
+
+
+**Databases & Data Engineering**
+
+
+
+
+
+
+\
+
+
+ETL/ELT · Data Warehousing · Dimensional Modeling · Star Schema · Snowflake Schema · PySpark · SSIS · SSAS
+
+**Business Intelligence & Analytics**
+
+\
+
+
+SSRS · Crystal Reports · Oracle BI Publisher · OTBI · Data Visualization · Business Reporting
+
+**Cloud & DevOps**
+
+
+
+
+\
+
+
+AWS · Microsoft Azure · Azure DevOps · CI/CD · Linux · GitHub Actions · Docker
+
+---
+
+## Engineering Expertise
+
+- Enterprise Application Development
+- Backend & API Engineering
+- Database Design & Development
+- Software Architecture & Design Patterns
+- Clean Architecture & SOLID Principles
+- Data Engineering & ETL Pipelines
+- Enterprise Integration
+- Performance & Query Optimization
+- Business Intelligence Solutions
+- Agile Software Development
+
+---
+
+## Selected Projects
+
+### Hotel Booking System
+
+Enterprise-oriented hotel reservation platform.
+
+**Technologies:** C#, ASP.NET Core, REST API, SQL Server, Entity Framework, React/Angular.
+
+### Enterprise Data Warehouse
+
+Data warehousing solution designed for business intelligence and reporting.
+
+**Technologies:** SQL Server, SSIS, ETL/ELT, Dimensional Modeling, Power BI.
+
+### Manufacturing ERP Platform
+
+Business management platform covering manufacturing and operational workflows.
+
+**Technologies:** C#, .NET, ASP.NET, SQL Server, Oracle, REST APIs.
+
+### Sales Analytics Platform
+
+Data analytics solution for sales performance, customer insights, and profitability analysis.
+
+**Technologies:** Python, SQL Server, PostgreSQL, Data Warehousing, Power BI.
+
+---
+
+## Certifications
+
+- Oracle Certified Associate (OCA)
+- Oracle Database SQL Expert
+
+---
+
+## Education
+
+**Master of Research in Information Technology**
+Specialization: Data Analytics
+
+**Master of Science in Data Analytics**
+
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=arafatpjl&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=arafatpjl\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=arafatpjl&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=arafatpjl\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=arafatpjl&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=arafatpjl\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
+
+## Connect With Me
+
+\<p>   \<a href="[https://www.linkedin.com/in/arafat-hossan-software-data-dba](https://www.linkedin.com/in/arafat-hossan-software-data-dba)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:arafathossan9101\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>Building reliable software, scalable systems, and meaningful technology solutions.\</i> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=arafatpjl&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=arafatpjl\&style=flat-square\&color=blue)" alt="Profile Views" /> \</p>
